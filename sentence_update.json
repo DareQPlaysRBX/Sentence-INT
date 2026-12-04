@@ -1,23 +1,23 @@
 {
   "version": "2.1.35",
-  "sha256": "39846e149719fb02bd4eb96f0a1b559a67bb50f1c4de4dd255c7ad5d9c5075ce",
-  "application_sha256": "2f59bdf3d998e6148d129cd095d619c6b97ac7533019fbe25da135f94d924db2",
+  "sha256": "910e8a58d69a169550846e8a48e21b7902f8f14d8d26ba4bb25e7a8cf92f6306",
+  "application_sha256": "fe89f32f0d528a65cf330095b330e0499ad9cd4e7e3a50f099bfcd8c1e9a0816",
   "layout_version": 4,
-  "runtime_file_size": 37832302,
-  "runtime_sha256": "5417e6ecb57f932da66c1fc740857e947de0fe8171b450da14b5a350692a0bee",
+  "runtime_file_size": 37833496,
+  "runtime_sha256": "ffdaf5775a4d7b8b5d6e05cb4719be6fe6b90aa2d87b6941958eeef20425fa58",
   "download_url": "https://gitlab.com/dareqplays/Sentence-INT/-/raw/main/Release.zip",
-  "changelog": "# SENTENCE 2.1.35\n\n- Official backgrounds and Crazy Mode video are stored outside SENTENCE.exe and included in the downloadable release archive.\n- The loading screen reads backgrounds from `%LOCALAPPDATA%/SentenceIDE/backgrounds`. Missing images do not block startup.\n- Crazy Mode streams its video through Tauri's scoped, read-only asset protocol, including HTTP range support. Volume, intensity, and confirmation behavior are unchanged.\n- The application does not extract or download fallback artwork. Run the installer to repair missing artwork.\n- Production assets do not include a backgrounds directory; development preview serves artwork from the installer payload.\n- The existing SENInstaller 2.6.19 can install and repair this package.\n\nSignature: Yume Bytes Community test certificate, self-signed and not trusted by Windows.",
-  "file_size": 94344911,
+  "changelog": "# SENTENCE 2.1.35\n\n- Restored the original OG Sentence palette and removed OG Sentence V2.\n- Set Rainbow RGB as the default theme for new and existing installations.\n- Updated the Welcome screen artwork and background presentation.\n- Lua/Luau syntax colors load immediately without depending on LSP semantic tokens.\n- Xeno and Velocity live-session files are stored in a dedicated folder and old files are cleaned up.\n- Multi-delete in Script Explorer permanently removes selected scripts without retaining drafts.\n- The Release archive includes the selected background assets and Crazy Mode video outside SENTENCE.exe.\n\nSignature: Yume Bytes Community test certificate, self-signed and not trusted by Windows.",
+  "file_size": 87486192,
   "is_mandatory": false,
-  "commit_sha": "117e2a9e1340acf16790168efa8217a2551c83ba",
+  "commit_sha": "3845abbaa6214f9fe5ed1f7b96d24b1b3fead4f4",
   "gitlab_project": "dareqplays/Sentence-INT",
   "file_path": "Release.zip",
   "software": {
     "version": "2.1.35",
     "format": "sentence-software-v1",
-    "sha256": "74a1ef0f4b45b764f20b4af6958729a3bcedb05d45a393c3089b9a9a0b51cee8",
-    "application_sha256": "2f59bdf3d998e6148d129cd095d619c6b97ac7533019fbe25da135f94d924db2",
-    "file_size": 68731970,
-    "commit_sha": "117e2a9e1340acf16790168efa8217a2551c83ba"
+    "sha256": "55575dd95d4c2a5242861e59c8fd8f226097297930f8f3143ffdeb50b0c46192",
+    "application_sha256": "fe89f32f0d528a65cf330095b330e0499ad9cd4e7e3a50f099bfcd8c1e9a0816",
+    "file_size": 68748833,
+    "commit_sha": "3845abbaa6214f9fe5ed1f7b96d24b1b3fead4f4"
   }
 }
