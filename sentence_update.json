@@ -1,23 +1,23 @@
 {
-  "version": "2.1.31",
-  "sha256": "ab326255d87d1380ce02b01cc98392ef98667d6d83682efabbcb65c3bcfef0a2",
-  "application_sha256": "0b621ca8e8bc327d5a983b12f638aaf459139de9ac4552069ca0516a68510ab3",
+  "version": "2.1.35",
+  "sha256": "39846e149719fb02bd4eb96f0a1b559a67bb50f1c4de4dd255c7ad5d9c5075ce",
+  "application_sha256": "2f59bdf3d998e6148d129cd095d619c6b97ac7533019fbe25da135f94d924db2",
   "layout_version": 4,
-  "runtime_file_size": 37826491,
-  "runtime_sha256": "d204605ee1343b861b1077553d8335ab23f117eac1a396a5acc410ffbfa939c1",
+  "runtime_file_size": 37832302,
+  "runtime_sha256": "5417e6ecb57f932da66c1fc740857e947de0fe8171b450da14b5a350692a0bee",
   "download_url": "https://gitlab.com/dareqplays/Sentence-INT/-/raw/main/Release.zip",
-  "changelog": "Velocity 1.5.9 with automatic decompiler startup after confirmed Attach, multi-selection deletion in Script Explorer, an updated WPF to Tauri migration changelog, and automatic cleanup of obsolete runtime files with log preservation.",
-  "file_size": 90807713,
+  "changelog": "# SENTENCE 2.1.35\n\n- Official backgrounds and Crazy Mode video are stored outside SENTENCE.exe and included in the downloadable release archive.\n- The loading screen reads backgrounds from `%LOCALAPPDATA%/SentenceIDE/backgrounds`. Missing images do not block startup.\n- Crazy Mode streams its video through Tauri's scoped, read-only asset protocol, including HTTP range support. Volume, intensity, and confirmation behavior are unchanged.\n- The application does not extract or download fallback artwork. Run the installer to repair missing artwork.\n- Production assets do not include a backgrounds directory; development preview serves artwork from the installer payload.\n- The existing SENInstaller 2.6.19 can install and repair this package.\n\nSignature: Yume Bytes Community test certificate, self-signed and not trusted by Windows.",
+  "file_size": 94344911,
   "is_mandatory": false,
-  "commit_sha": "730cc12d4823897856b4f2904557ca67a09d668e",
+  "commit_sha": "117e2a9e1340acf16790168efa8217a2551c83ba",
   "gitlab_project": "dareqplays/Sentence-INT",
   "file_path": "Release.zip",
   "software": {
-    "version": "2.1.31",
+    "version": "2.1.35",
     "format": "sentence-software-v1",
-    "sha256": "347cccb773d35e82004cb2259e6554d081f9f169330a66116b8600726d227cff",
-    "application_sha256": "0b621ca8e8bc327d5a983b12f638aaf459139de9ac4552069ca0516a68510ab3",
-    "file_size": 68729317,
-    "commit_sha": "730cc12d4823897856b4f2904557ca67a09d668e"
+    "sha256": "74a1ef0f4b45b764f20b4af6958729a3bcedb05d45a393c3089b9a9a0b51cee8",
+    "application_sha256": "2f59bdf3d998e6148d129cd095d619c6b97ac7533019fbe25da135f94d924db2",
+    "file_size": 68731970,
+    "commit_sha": "117e2a9e1340acf16790168efa8217a2551c83ba"
   }
 }
